@@ -1,0 +1,92 @@
+body {
+    margin: 0px;
+    background-color: rgb(167, 211, 243);
+}
+
+h1 {
+    font-size: 2.5em;          
+    color: #f0eded;               
+    text-align: center;       
+    margin: 20px 0;           
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+h2 {
+    font-size: 1.8em;          
+    color: #f5f2f2;               
+    margin: 15px 0;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+h3 {
+    font-size: 1.2em;          
+    color: #f5f2f2;               
+    margin: 10px 0;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+.navbar {
+    background-color: rgb(97, 163, 249);
+    font-family: Arial, sans-serif;
+    width: 100%;
+    padding: 10px;
+    top: 0;
+}
+
+.navbar ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.navbar li {
+    margin-right: 10px;
+}
+
+.navbar a {
+    text-decoration: none;
+}
+
+a {
+  color: #f7f9fc;        
+  font-weight: bold;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+a:hover {
+  color: #c6c5c5;       
+}
+
+:root {
+    --bg-color-light: rgb(167, 211, 243);
+    --text-color-light: #000;
+    --bg-color-dark: #0a0e50;
+    --text-color-dark: #fff;
+}
+
+body {
+    background-color: var(--bg-color-light);
+    color: var(--text-color-light);
+}
+
+:root.dark-mode body {
+    background-color: var(--bg-color-dark);
+    color: var(--text-color-dark);
+}
+
+#light-button {
+    background-color: #1a73e8;   
+    color: white;                
+    border-radius: 8px; 
+    border: 1px solid white;         
+    font-size: 14px;             
+    cursor: pointer;        
+    margin-left: auto;    
+    padding: 10px 20px;       
+    margin-right: 20px   
+}
+
+#light-button:hover {
+  background-color: #155ab6;   
+}
